@@ -1,4 +1,4 @@
-# Calling relative URLs via `RestTemplate`
+### Calling relative URLs via `RestTemplate`
 
 ```
 @RequestMapping("value = "/test", method = RequestMethod.GET)
